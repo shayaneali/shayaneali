@@ -68,7 +68,7 @@ React · Git workflows · Advanced JavaScript
 |---|---------|--------|
 | 1 | [SEO Meta Tag Checker](https://github.com/shayaneali/seo-meta-tag-checker) — [Live demo](https://shayaneali.github.io/seo-meta-tag-checker/) | ✅ Live |
 | 2 | [Schema Markup Generator](https://github.com/shayaneali/schema-markup-generator) — [Live demo](https://shayaneali.github.io/schema-markup-generator/) | ✅ Live |
-| 3 | SERP Snippet Previewer (desktop + mobile, pixel-width warnings) | 🔜 Planned |
+| 3 | [SERP Snippet Previewer](https://github.com/shayaneali/serp-snippet-previewer) — [Live demo](https://shayaneali.github.io/serp-snippet-previewer/) | ✅ Live |
 | 4 | AI Alt-Text & Meta Description Writer | 🔜 Planned |
 | 5 | Core Web Vitals Dashboard (PageSpeed Insights API) | 🔜 Planned |
 | 6 | AI Prompt Library for Web Devs | 🔜 Planned |
